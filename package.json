@@ -1,6 +1,6 @@
 {
   "name": "taiwan-calendar",
-  "version": "0.0.0",
+  "version": "1.0.0",
   "description": "臺灣政府行政機關辦公日曆：查某天是否上班、計算工作日、期限遇假日順延",
   "license": "MIT",
   "author": {
