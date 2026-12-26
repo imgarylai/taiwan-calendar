@@ -30,3 +30,4 @@ pnpm run update-data   # 下載資料集，重寫 src/data.ts
 - 更新腳本遇到缺日、欄位改變或少了年度就失敗，寧可不更新。
 - 測試只斷言已經過去的日子，資料集修訂未來年度時不必改測試。
 - commit 採用 Conventional Commits：類型用英文，說明用繁體中文。
+- 合併到 `main` 後由 semantic-release 自動發佈。不手動改 `version` 或 `CHANGELOG.md`，repo 裡不放 npm token。
