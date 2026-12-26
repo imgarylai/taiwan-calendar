@@ -5,7 +5,7 @@
 [![CI](https://github.com/imgarylai/taiwan-calendar/actions/workflows/test.yml/badge.svg)](https://github.com/imgarylai/taiwan-calendar/actions/workflows/test.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-收錄 2017 年至 2027 年。每週自動比對一次官方資料集，有新年度或修訂就更新並發版。
+收錄 2017 年至 2027 年。每月自動比對一次官方資料集，有新年度或修訂就更新並發版。
 
 ## 安裝
 

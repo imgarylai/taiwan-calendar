@@ -1,9 +1,9 @@
 name: Update data
 
-# 每週下載一次資料集。有變動且檢查通過才 commit，再呼叫 release.yml 發版。
+# 每月下載一次資料集；政府臨時修訂時可手動執行。有變動且檢查通過才 commit，再呼叫 release.yml 發版。
 on:
   schedule:
-    - cron: "17 2 * * 1"
+    - cron: "17 2 1 * *"
   workflow_dispatch:
 
 permissions:

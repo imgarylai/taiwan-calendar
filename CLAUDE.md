@@ -20,7 +20,7 @@ pnpm run update-data   # 下載資料集，重寫 src/data.ts
 - `src/data.ts`：產生的資料，只列例外與有備註的日子。
 - `src/index.ts`：公開 API。
 - `scripts/calendar.mjs`：CSV 轉資料檔的純函式；`scripts/update.mjs` 負責下載與寫檔。
-- `.github/workflows/update.yml`：每週更新資料並呼叫發版。
+- `.github/workflows/update.yml`：每月更新資料並呼叫發版。
 
 ## 規則
 
