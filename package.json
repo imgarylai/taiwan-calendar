@@ -1,0 +1,83 @@
+{
+  "name": "taiwan-calendar",
+  "version": "0.0.0",
+  "private": true,
+  "description": "臺灣政府行政機關辦公日曆：查某天是否上班、計算工作日、期限遇假日順延",
+  "license": "MIT",
+  "author": {
+    "name": "Gary Lai",
+    "url": "https://github.com/imgarylai"
+  },
+  "homepage": "https://github.com/imgarylai/taiwan-calendar#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/imgarylai/taiwan-calendar.git"
+  },
+  "bugs": {
+    "url": "https://github.com/imgarylai/taiwan-calendar/issues"
+  },
+  "type": "module",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.mjs"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    }
+  },
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "src"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsup",
+    "clean": "rimraf dist coverage",
+    "lint": "eslint .",
+    "prepack": "pnpm run build",
+    "test": "jest && node --test scripts/calendar.test.mjs",
+    "type-check": "tsc --noEmit && tsc --noEmit -p tsconfig.test.json",
+    "update-data": "node scripts/update.mjs && prettier --write src/data.ts"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.0",
+    "@types/jest": "^30.0.0",
+    "@types/node": "^24.0.0",
+    "@typescript-eslint/eslint-plugin": "^8.0.0",
+    "@typescript-eslint/parser": "^8.0.0",
+    "eslint": "^10.0.0",
+    "eslint-config-prettier": "^10.0.0",
+    "jest": "^30.0.0",
+    "prettier": "^3.2.5",
+    "rimraf": "^6.0.0",
+    "ts-jest": "^29.1.2",
+    "tsup": "^8.0.2",
+    "typescript": "6.0.3"
+  },
+  "keywords": [
+    "taiwan",
+    "calendar",
+    "holiday",
+    "workday",
+    "business-day",
+    "台灣",
+    "臺灣",
+    "行事曆",
+    "辦公日曆",
+    "工作日",
+    "假日",
+    "補班"
+  ],
+  "engines": {
+    "node": ">=22.0.0",
+    "pnpm": ">=10"
+  },
+  "packageManager": "pnpm@10.34.5"
+}
